@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Valdren"><defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FBE7B0"/><stop offset="1" stop-color="#C08A34"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#C99A45"/><stop offset="1" stop-color="#6E4718"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#070B1A"/><stop offset="1" stop-color="#27345C"/></linearGradient>
+<linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F7F3EA"/><stop offset="1" stop-color="#E3D6BC"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#F3C969" stop-opacity=".35"/><stop offset="1" stop-color="#F3C969" stop-opacity="0"/></radialGradient>
+</defs><rect width="64" height="64" rx="14" fill="url(#sky)"/><circle cx="32.0" cy="32.0" r="30.72" fill="url(#glow)"/><g transform="translate(3 2) scale(0.29)"><path fill="url(#g1)" d="M24 42L46 48L100 166V190Z"/><path fill="url(#g2)" d="M46 48L62 46L100 138V166Z"/>
+<path fill="url(#g1)" d="M4 58L32 64L46 96Z"/><path fill="url(#g2)" d="M16 88L48 96L62 130Z"/><g transform="matrix(-1 0 0 1 200 0)"><path fill="url(#g1)" d="M24 42L46 48L100 166V190Z"/><path fill="url(#g2)" d="M46 48L62 46L100 138V166Z"/>
+<path fill="url(#g1)" d="M4 58L32 64L46 96Z"/><path fill="url(#g2)" d="M16 88L48 96L62 130Z"/></g><path fill="url(#g1)" d="M100 146L90 72L100 62Z"/><path fill="url(#g2)" d="M100 146L110 72L100 62Z"/>
+<path fill="url(#g1)" d="M70 50L100 60L130 50L126 62L100 72L74 62Z"/><path fill="url(#g2)" d="M96 34H104V60H96Z"/>
+<path fill="url(#g1)" d="M100 14L110 27L100 40L90 27Z"/></g></svg>
